@@ -52,8 +52,8 @@
                         hiddenInput.setAttribute('data-min', item.harga_awal);
                     }
                 });
-            } catch (e) { 
-                console.log("Koneksi sibuk, mencoba sinkronisasi ulang..."); 
+            } catch (e) {
+                console.log("Koneksi sibuk, mencoba sinkronisasi ulang...");
             }
         }
 
@@ -62,4 +62,5 @@
     </script>
 
 </body>
+
 </html>
